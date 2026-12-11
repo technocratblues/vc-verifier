@@ -109,7 +109,7 @@ class X5uPublicKeyResolver {
         return certs[0]
     }
 
-    fun resolve(uri: String, issuer: URI, x5t: X5tHash? = null): PublicKey {
+    fun resolve(uri: String, issuer: URI, x5t: X5tHash): PublicKey {
         requireBoundedPlainUrl(uri)
         requireHttps(uri)
         requireSameHostAsIssuer(uri, issuer)
